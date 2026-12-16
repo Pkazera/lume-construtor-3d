@@ -83,13 +83,17 @@ LEIA-ME.txt            # instruções originais (Windows)
 
 ## Capturas de tela
 
-_(adicione aqui 2 ou 3 prints: fachada da Casa Modelo, interior e modo construção)_
+**Fachada da Casa Modelo**
 
-```
-![Fachada](imagens/fachada.png)
-![Interior](imagens/interior.png)
-![Modo construção](imagens/construcao.png)
-```
+![Fachada](imagens/01_fachada.png)
+
+**Interior: sala de estar**
+
+![Interior da sala](imagens/07_interior_sala.png)
+
+**Fachada à noite**
+
+![Fachada à noite](imagens/08_noite_fachada.png)
 
 ## Autor
 
