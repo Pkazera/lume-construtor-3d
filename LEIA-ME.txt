@@ -1,0 +1,45 @@
+LUME ARQUITETURA - CONSTRUTOR 3D
+================================
+Programa em Python (PyVista) para construir uma casa em 3D: paredes, pisos, andares, telhados,
+escadas e móveis, com modo de visualização, cortes, sol/sombras, tour automático e fotos.
+
+
+COMO ABRIR (Windows com Python 3.10 ou mais novo instalado)
+-----------------------------------------------------------
+1. Dê dois cliques em  instalar_dependencias.bat   (só na primeira vez; precisa de internet)
+2. Dê dois cliques em  iniciar_lume.bat
+
+Para apresentar (abre a Casa Modelo e já inicia o tour):   iniciar_lume.bat --casa --tour
+Outras opções:  --construir (abre no modo construção)  |  --seguro (sem texturas e sem sombras)
+
+Se alguma coisa der errado, o erro aparece na janela preta e fica salvo em erro_lume.txt.
+Mantenha os arquivos .py na mesma pasta.
+
+
+SEM PRECISAR DE PYTHON (gerar o programa .exe)
+----------------------------------------------
+Em um PC com Python, dê dois cliques em  criar_executavel.bat  (demora alguns minutos).
+Vai ser criada a pasta  dist\LumeConstrutor3D  - ela inteira é o programa e pode ser copiada
+para um pendrive. Dentro dela:  Abrir.bat (modo construção) e Apresentar.bat (casa modelo + tour).
+
+
+O BÁSICO DO PROGRAMA
+--------------------
+B ................ alterna entre MODO CONSTRUÇÃO (aparece a grade) e MODO VISUALIZAÇÃO (só olhar)
+W A S D .......... mover a câmera | Espaço sobe | Ctrl desce | botão direito + mouse: olhar
+PgUp / PgDn ...... sobe/desce o andar (o de cima some, como no The Sims)
+1 a 9 ............ escolhe o item da barra | E abre o inventário (por categoria, cômodo ou função)
+Clique/arraste ... usa o item (antes de colocar aparece o "fantasma": verde pode, vermelho não)
+G ................ gira | Delete apaga | Z desfaz | Esc volta para a Mão
+Engrenagem (canto superior direito) ou Esc: menu com sombras, horário, corte, vistas, tour, fotos,
+salvar/carregar e a lista completa de comandos.
+F7 casa modelo | F6 terreno vazio | F12 salva as imagens do relatório | P tour automático
+
+
+ARQUIVOS
+--------
+visualizador_lume.py ...... o programa
+modo_construcao.py ........ catálogo de móveis, paletas de cores e lógica de construção
+iniciar_lume.bat .......... abre o programa
+instalar_dependencias.bat . instala as bibliotecas necessárias
+criar_executavel.bat ...... gera o programa .exe (sem Python)

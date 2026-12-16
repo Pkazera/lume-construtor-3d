@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+erro_lume.txt
+layout_casa.json
+relatorio_lume_*/
+build/
+dist/
+*.spec
